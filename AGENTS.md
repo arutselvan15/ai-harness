@@ -16,6 +16,17 @@ Human-oriented context lives in `README.md`. This file holds agent-specific setu
 
 No virtualenv or dependency install is required today (`dependencies` is empty).
 
+## OpenSpec
+
+Spec-driven planning lives under `openspec/` ([OpenSpec](https://openspec.dev/)). Config: `openspec/config.yaml`.
+
+- **Before sizable features:** use Cursor `/opsx-propose` (or `/opsx-explore` when requirements are unclear) to create proposal, tasks, design, and spec deltas under `openspec/changes/`.
+- **Implement:** `/opsx-apply` · **Verify:** `/opsx-verify` · **Finish:** `/opsx-archive`
+- **Refresh slash commands/skills after CLI upgrade:** `openspec update` (requires `@fission-ai/openspec` globally or via `npx`).
+- Checked-in capabilities go in `openspec/specs/<capability>/spec.md` as they are defined.
+
+Do not skip spec alignment for multi-step or behavioral changes unless the user explicitly wants a quick one-off edit.
+
 ## Code style
 
 - Python 3.11+ with type hints on public functions (e.g. `main() -> None`).

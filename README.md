@@ -16,3 +16,13 @@ python main.py
 ```
 
 Expected output: `Hello, world!`
+
+## OpenSpec (spec-driven planning)
+
+This repo uses [OpenSpec](https://openspec.dev/) for lightweight specs and change proposals in `openspec/`.
+
+- **Explore / propose:** in Cursor, `/opsx-explore` or `/opsx-propose "your idea"`
+- **CLI (Node 20+):** `npx @fission-ai/openspec@latest init` (already done) · refresh agent files with `openspec update`
+- **Layout:** `openspec/specs/` (capabilities), `openspec/changes/` (in-flight work)
+
+See [OpenSpec getting started](https://github.com/Fission-AI/OpenSpec/blob/main/docs/getting-started.md).

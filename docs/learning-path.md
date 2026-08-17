@@ -4,7 +4,7 @@ This document lists **only harness steps already implemented in this repo**, in 
 
 **What is an AI harness?** A thin layer of repo conventions—runnable app, human docs, agent docs, skills, and verification—so AI-assisted work stays aligned instead of ad-hoc prompting.
 
-**Current status:** Steps 1–5 complete.
+**Current status:** Steps 1–6 complete.
 
 ---
 
@@ -82,6 +82,27 @@ npx --yes skills add agentskillexchange/skills \
 
 ---
 
+## Step 6 — OpenSpec (spec-driven planning)
+
+**Goal:** Keep requirements and change plans in the repo so agents and humans align before and during implementation.
+
+| In this repo | Learning links |
+|--------------|----------------|
+| [openspec/config.yaml](../openspec/config.yaml) | [OpenSpec](https://openspec.dev/) |
+| `openspec/specs/` (capabilities), `openspec/changes/` (proposals) | [Getting started](https://github.com/Fission-AI/OpenSpec/blob/main/docs/getting-started.md) |
+| Cursor: `/opsx-propose`, `/opsx-apply`, `/opsx-archive` (see `.cursor/commands/`) | [How commands work](https://github.com/Fission-AI/OpenSpec/blob/main/docs/how-commands-work.md) |
+| Refresh after CLI upgrade: `openspec update` | [OpenSpec on GitHub](https://github.com/Fission-AI/OpenSpec/) |
+
+**Initialize (already done in this repo):**
+
+```bash
+npx --yes @fission-ai/openspec@latest init --tools cursor --no-animation --force
+```
+
+**Done when:** `openspec/` exists, Cursor OpenSpec commands/skills are present, and new features start from a change under `openspec/changes/` when scope is non-trivial.
+
+---
+
 ## Progress (implemented steps)
 
 ```mermaid
@@ -90,6 +111,7 @@ flowchart LR
   B --> C[Step 3 Commits]
   C --> D[Step 4 Project skills]
   D --> E[Step 5 Marketplace + Vulture]
+  E --> F[Step 6 OpenSpec]
 ```
 
 ---
