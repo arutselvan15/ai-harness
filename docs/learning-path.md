@@ -4,7 +4,7 @@ This document lists **only harness steps already implemented in this repo**, in 
 
 **What is an AI harness?** A thin layer of repo conventions—runnable app, human docs, agent docs, skills, and verification—so AI-assisted work stays aligned instead of ad-hoc prompting.
 
-**Current status:** Steps 1–6 complete.
+**Current status:** Steps 1–7 complete.
 
 ---
 
@@ -103,6 +103,21 @@ npx --yes @fission-ai/openspec@latest init --tools cursor --no-animation --force
 
 ---
 
+## Step 7 — Python package layout and uv
+
+**Goal:** Standard `src/` package, locked dependencies, and automated smoke tests so the repo scales beyond a single root script.
+
+| In this repo | Learning links |
+|--------------|----------------|
+| `src/ai_harness/`, `uv.lock`, [pyproject.toml](../pyproject.toml) | [uv documentation](https://docs.astral.sh/uv/) |
+| Run: `uv sync --all-groups`, `uv run ai-harness` | [src layout vs flat](https://packaging.python.org/en/latest/discussions/src-layout-vs-flat-layout/) |
+| Test/lint: `uv run pytest`, `uv run ruff check` | [pytest docs](https://docs.pytest.org/en/stable/) |
+| Change that introduced layout: `openspec/changes/add-python-package-layout/` | [Hatchling](https://hatch.pypa.io/latest/) |
+
+**Done when:** No root `main.py`; package installs via uv; tests pass; README and AGENTS.md document uv commands.
+
+---
+
 ## Progress (implemented steps)
 
 ```mermaid
@@ -112,6 +127,7 @@ flowchart LR
   C --> D[Step 4 Project skills]
   D --> E[Step 5 Marketplace + Vulture]
   E --> F[Step 6 OpenSpec]
+  F --> G[Step 7 Package + uv]
 ```
 
 ---

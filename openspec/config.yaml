@@ -2,10 +2,11 @@ schema: spec-driven
 
 context: |
   Project: AI Harness — learning repo for agent-friendly conventions.
-  App: Python 3.11+, entrypoint main.py, packaging in pyproject.toml.
+  App: Python 3.11+, package src/ai_harness/, uv sync --all-groups, uv run ai-harness.
   Docs: README (humans), AGENTS.md (agents), docs/learning-path.md (completed harness steps).
   Commits: Conventional Commits (see AGENTS.md).
   Skills: .agents/skills/ (project skills) and .cursor/skills/ (OpenSpec-generated).
+  Verify: uv run pytest, uv run ruff check.
 
 # Per-artifact rules (optional)
 # Add custom rules for specific artifacts.

@@ -9,13 +9,34 @@ This project is to use the methodology step by step and demonstrate and document
 Step-by-step record of **completed** harness steps (updated as you implement more): **[docs/learning-path.md](docs/learning-path.md)**  
 Index: [docs/README.md](docs/README.md)
 
+## Setup
+
+Install [uv](https://docs.astral.sh/uv/), then sync the environment (includes dev tools):
+
+```bash
+uv sync --all-groups
+```
+
 ## Run
 
 ```bash
-python main.py
+uv run ai-harness
+```
+
+Or:
+
+```bash
+uv run python -m ai_harness
 ```
 
 Expected output: `Hello, world!`
+
+## Test
+
+```bash
+uv run pytest
+uv run ruff check
+```
 
 ## OpenSpec (spec-driven planning)
 

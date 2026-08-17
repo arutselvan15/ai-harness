@@ -4,17 +4,18 @@ Instructions for coding agents working on this repository.
 
 ## Project overview
 
-AI Harness is a learning repo for applying an “AI harness” methodology step by step. The codebase is intentionally small: a single Python entrypoint at the repo root. Prefer minimal, focused changes that match the current scope unless the user asks to expand the project.
+AI Harness is a learning repo for applying an “AI harness” methodology step by step. Application code lives in `src/ai_harness/`. Prefer minimal, focused changes that match the current scope unless the user asks to expand the project.
 
 Human-oriented context lives in `README.md`. This file holds agent-specific setup, conventions, and workflow.
 
 ## Setup commands
 
 - Requires Python **3.11+** (see `pyproject.toml`).
-- Run the app: `python main.py`
-- Optional editable install: `pip install -e .` then `ai-harness` (console script maps to `main:main`).
+- Install [uv](https://docs.astral.sh/uv/); sync: `uv sync --all-groups`
+- Run the app: `uv run ai-harness` or `uv run python -m ai_harness`
+- Tests: `uv run pytest` · Lint: `uv run ruff check`
 
-No virtualenv or dependency install is required today (`dependencies` is empty).
+Runtime `[project.dependencies]` may stay empty; dev tools live in `[dependency-groups] dev`. Add runtime deps only when the user or an approved OpenSpec change requires them.
 
 ## OpenSpec
 
@@ -30,14 +31,14 @@ Do not skip spec alignment for multi-step or behavioral changes unless the user 
 ## Code style
 
 - Python 3.11+ with type hints on public functions (e.g. `main() -> None`).
-- Keep `main.py` as the primary entrypoint unless the layout is deliberately changed.
+- Package entrypoint: `src/ai_harness/main.py` (`ai_harness.main:main`).
 - Match existing formatting: simple functions, no unnecessary abstractions for a learning/demo repo.
-- Do not add dependencies to `pyproject.toml` without an explicit user request.
 
 ## Testing instructions
 
-- There is no test suite yet. After adding tests, document the run command here (e.g. `pytest`).
-- Before finishing a task that changes behavior, run `python main.py` and confirm expected output (`Hello, world!` until the app evolves).
+- Run `uv run pytest` before finishing tasks that change behavior.
+- Run `uv run ai-harness` and confirm expected output (`Hello, world!` until the app evolves).
+- Optional dead-code scan: `python3 -m vulture src tests` when vulture is installed.
 
 ## Security and secrets
 
