@@ -74,3 +74,4 @@ chore: ignore local .venv directory
 
 - Update `README.md` for humans (what/why/how to run).
 - Update this file with new commands, layout, and test steps so agents stay aligned.
+- After completing a new harness layer, append that step to [docs/learning-path.md](docs/learning-path.md) and update README / this file as needed.

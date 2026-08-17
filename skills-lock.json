@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "Find unused Python code before cleanup refactors with Vulture": {
+      "source": "agentskillexchange/skills",
+      "sourceType": "github",
+      "skillPath": "skills/find-unused-python-code-before-cleanup-refactors-with-vulture/SKILL.md",
+      "computedHash": "ce73ac59d51d06509b4153a339da7aa81f2cd51a4430a821c825c76899a4b44d"
+    }
+  }
+}
