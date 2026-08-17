@@ -39,6 +39,37 @@ No virtualenv or dependency install is required today (`dependencies` is empty).
 - Do not force-push to `main`.
 - Keep commit messages short and focused on **why**, not a file list.
 
+### Commit message format
+
+Use [Conventional Commits](https://www.conventionalcommits.org/) style:
+
+```text
+type: message
+```
+
+- **type** — lowercase tag describing the change (pick one):
+  - `feat` — new behavior or capability
+  - `fix` — bug fix
+  - `docs` — documentation only (`README.md`, `AGENTS.md`, comments)
+  - `chore` — maintenance (deps, tooling, `.gitignore`) without product behavior change
+  - `refactor` — code change that neither fixes a bug nor adds a feature
+  - `test` — adding or updating tests
+  - `ci` — CI/CD configuration
+  - `build` — build system or packaging (`pyproject.toml` scripts/metadata)
+  - `perf` — performance improvement
+  - `style` — formatting, no logic change
+  - `revert` — revert a prior commit
+- **message** — imperative, concise summary (no period at the end); optional body after a blank line for context.
+
+Examples:
+
+```text
+feat: add roll-dice skill under .agents/skills
+docs: document semantic commit format in AGENTS.md
+fix: handle invalid die sides in main
+chore: ignore local .venv directory
+```
+
 ## When expanding the project
 
 - Update `README.md` for humans (what/why/how to run).
