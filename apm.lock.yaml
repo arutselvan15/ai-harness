@@ -1,5 +1,189 @@
 lockfile_version: '1'
-generated_at: '2026-08-17T02:52:54.429558+00:00'
+generated_at: '2026-08-17T02:59:12.115171+00:00'
 apm_version: 0.28.0
-dependencies: []
-deployments: []
+dependencies:
+- repo_url: github/awesome-copilot
+  name: pytest-coverage
+  host: github.com
+  resolved_commit: a80885b76044550770f60f360f8a0e5ae3524a31
+  version: unknown
+  virtual_path: skills/pytest-coverage
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/pytest-coverage
+  - .agents/skills/pytest-coverage/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/pytest-coverage/SKILL.md: sha256:3778add8809c5aac585ab764090f46e7cfdb009ae3fc9fb308710538627970f9
+  content_hash: sha256:06481f4bbc6d80a52091ec9ba5856eb1dc5f80cbabb40fd4ad02aaea3085a0dc
+- repo_url: github/awesome-copilot
+  name: secret-scanning
+  host: github.com
+  resolved_commit: a80885b76044550770f60f360f8a0e5ae3524a31
+  version: unknown
+  virtual_path: skills/secret-scanning
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/secret-scanning
+  - .agents/skills/secret-scanning/SKILL.md
+  - .agents/skills/secret-scanning/references/alerts-and-remediation.md
+  - .agents/skills/secret-scanning/references/custom-patterns.md
+  - .agents/skills/secret-scanning/references/push-protection.md
+  deployed_file_hashes:
+    .agents/skills/secret-scanning/SKILL.md: sha256:ebbaf8a49777e8be6d8c220b91bbee935b2aaab81b3ee976562484a339d750db
+    .agents/skills/secret-scanning/references/alerts-and-remediation.md: sha256:4a2c661c87ae7ab74f8011f8c66b9e2595d63b4055b8b8eb62fb5d24141db678
+    .agents/skills/secret-scanning/references/custom-patterns.md: sha256:749576858dae53fb08f5088dba819cb5865d28f8c63d1d4dd6eccfee67128d8f
+    .agents/skills/secret-scanning/references/push-protection.md: sha256:01aeda8a3896cfa3b774b84fdc6cfcfaf85e80c82a326ccac09750b45581eae0
+  content_hash: sha256:20384724e006def64de6005b90b6a65be97342605f3c20e4303c036e2d5171f7
+- repo_url: github/awesome-copilot
+  name: security-review
+  host: github.com
+  resolved_commit: a80885b76044550770f60f360f8a0e5ae3524a31
+  version: unknown
+  virtual_path: skills/security-review
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/security-review
+  - .agents/skills/security-review/SKILL.md
+  - .agents/skills/security-review/references/language-patterns.md
+  - .agents/skills/security-review/references/report-format.md
+  - .agents/skills/security-review/references/secret-patterns.md
+  - .agents/skills/security-review/references/vuln-categories.md
+  - .agents/skills/security-review/references/vulnerable-packages.md
+  deployed_file_hashes:
+    .agents/skills/security-review/SKILL.md: sha256:002392d88637b89e4cbc409a0531834970937f3b57c0b448a17e04b5ca6d356c
+    .agents/skills/security-review/references/language-patterns.md: sha256:ddfbcbb68b9d605789c85a168a274219f0ad86f5fc76b46b5332eb42f0c042b3
+    .agents/skills/security-review/references/report-format.md: sha256:688ef9f2862303527314eb17a090a72d512b907a685f5d1f122d6ebd5ae66db1
+    .agents/skills/security-review/references/secret-patterns.md: sha256:38f84f60021490d785f33fc70f2ce784888d2a751781a881372e6862e7e11288
+    .agents/skills/security-review/references/vuln-categories.md: sha256:d06159479bd92b9dcf3a2842e09f7712f1fd297c0bc9792fe20bc3cb69188df5
+    .agents/skills/security-review/references/vulnerable-packages.md: sha256:8693a6a258bad18a8a1d0925bc1eae9c744071ff37a36b8f1da83adca93608af
+  content_hash: sha256:a0fc25587c016178c9cf6238ac8702695fa761694965192472487f92093db571
+deployments:
+- kind: project-relative
+  target: agents
+  value: .agents/skills/pytest-coverage
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot/skills/pytest-coverage
+  active_owner: github/awesome-copilot/skills/pytest-coverage
+  content_hash: null
+- kind: project-relative
+  target: agents
+  value: .agents/skills/pytest-coverage/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot/skills/pytest-coverage
+  active_owner: github/awesome-copilot/skills/pytest-coverage
+  content_hash: sha256:3778add8809c5aac585ab764090f46e7cfdb009ae3fc9fb308710538627970f9
+- kind: project-relative
+  target: agents
+  value: .agents/skills/secret-scanning
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot/skills/secret-scanning
+  active_owner: github/awesome-copilot/skills/secret-scanning
+  content_hash: null
+- kind: project-relative
+  target: agents
+  value: .agents/skills/secret-scanning/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot/skills/secret-scanning
+  active_owner: github/awesome-copilot/skills/secret-scanning
+  content_hash: sha256:ebbaf8a49777e8be6d8c220b91bbee935b2aaab81b3ee976562484a339d750db
+- kind: project-relative
+  target: agents
+  value: .agents/skills/secret-scanning/references/alerts-and-remediation.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot/skills/secret-scanning
+  active_owner: github/awesome-copilot/skills/secret-scanning
+  content_hash: sha256:4a2c661c87ae7ab74f8011f8c66b9e2595d63b4055b8b8eb62fb5d24141db678
+- kind: project-relative
+  target: agents
+  value: .agents/skills/secret-scanning/references/custom-patterns.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot/skills/secret-scanning
+  active_owner: github/awesome-copilot/skills/secret-scanning
+  content_hash: sha256:749576858dae53fb08f5088dba819cb5865d28f8c63d1d4dd6eccfee67128d8f
+- kind: project-relative
+  target: agents
+  value: .agents/skills/secret-scanning/references/push-protection.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot/skills/secret-scanning
+  active_owner: github/awesome-copilot/skills/secret-scanning
+  content_hash: sha256:01aeda8a3896cfa3b774b84fdc6cfcfaf85e80c82a326ccac09750b45581eae0
+- kind: project-relative
+  target: agents
+  value: .agents/skills/security-review
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot/skills/security-review
+  active_owner: github/awesome-copilot/skills/security-review
+  content_hash: null
+- kind: project-relative
+  target: agents
+  value: .agents/skills/security-review/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot/skills/security-review
+  active_owner: github/awesome-copilot/skills/security-review
+  content_hash: sha256:002392d88637b89e4cbc409a0531834970937f3b57c0b448a17e04b5ca6d356c
+- kind: project-relative
+  target: agents
+  value: .agents/skills/security-review/references/language-patterns.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot/skills/security-review
+  active_owner: github/awesome-copilot/skills/security-review
+  content_hash: sha256:ddfbcbb68b9d605789c85a168a274219f0ad86f5fc76b46b5332eb42f0c042b3
+- kind: project-relative
+  target: agents
+  value: .agents/skills/security-review/references/report-format.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot/skills/security-review
+  active_owner: github/awesome-copilot/skills/security-review
+  content_hash: sha256:688ef9f2862303527314eb17a090a72d512b907a685f5d1f122d6ebd5ae66db1
+- kind: project-relative
+  target: agents
+  value: .agents/skills/security-review/references/secret-patterns.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot/skills/security-review
+  active_owner: github/awesome-copilot/skills/security-review
+  content_hash: sha256:38f84f60021490d785f33fc70f2ce784888d2a751781a881372e6862e7e11288
+- kind: project-relative
+  target: agents
+  value: .agents/skills/security-review/references/vuln-categories.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot/skills/security-review
+  active_owner: github/awesome-copilot/skills/security-review
+  content_hash: sha256:d06159479bd92b9dcf3a2842e09f7712f1fd297c0bc9792fe20bc3cb69188df5
+- kind: project-relative
+  target: agents
+  value: .agents/skills/security-review/references/vulnerable-packages.md
+  runtime: null
+  scope: project
+  owners:
+  - github/awesome-copilot/skills/security-review
+  active_owner: github/awesome-copilot/skills/security-review
+  content_hash: sha256:8693a6a258bad18a8a1d0925bc1eae9c744071ff37a36b8f1da83adca93608af

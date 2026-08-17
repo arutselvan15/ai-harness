@@ -1,15 +1,19 @@
 name: ai-harness
 version: 0.0.0
-description: Learning repo for AI harness methodology (Python app in src/ai_harness/)
+description: Learning repo for AI harness methodology (Python app in 
+  src/ai_harness/)
 author: arutselvan15
 # Which agent platforms to deploy to.
 # Resolution order: --target flag > this field > auto-detect from filesystem.
 # Detected in this repo: cursor (active via .cursor/). Others inactive until their marker files exist.
 # Accepted values: agent-skills, antigravity, claude, codex, copilot, cursor, gemini, grok-build, kiro, opencode, windsurf
 targets:
-- cursor
+  - cursor
 dependencies:
-  apm: []
+  apm:
+    - github/awesome-copilot/skills/pytest-coverage
+    - github/awesome-copilot/skills/secret-scanning
+    - github/awesome-copilot/skills/security-review
   mcp: []
 # Auto-discover local primitives (instructions, skills, etc.) from the project tree.
 includes: auto
