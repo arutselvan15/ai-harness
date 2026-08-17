@@ -28,6 +28,14 @@ Spec-driven planning lives under `openspec/` ([OpenSpec](https://openspec.dev/))
 
 Do not skip spec alignment for multi-step or behavioral changes unless the user explicitly wants a quick one-off edit.
 
+## APM (agent package manager)
+
+Declare and install shared agent primitives via [APM](https://microsoft.github.io/apm/). Manifest: `apm.yml`, lockfile: `apm.lock.yaml`, target: **cursor**.
+
+- After changing dependencies: `apm install` (commit `apm.yml` + `apm.lock.yaml`; do not commit `apm_modules/`).
+- Local project skills live in `.agents/skills/`; remote packages deploy per target when listed under `dependencies.apm`.
+- Optional MCP entries under `dependencies.mcp` are policy-checked at install time.
+
 ## Code style
 
 - Python 3.11+ with type hints on public functions (e.g. `main() -> None`).
@@ -48,6 +56,7 @@ Do not skip spec alignment for multi-step or behavioral changes unless the user 
 ## Git workflow
 
 - Create commits only when the user asks.
+- When the user asks to **commit** or **push**, follow [.agents/skills/git-commit-push/SKILL.md](.agents/skills/git-commit-push/SKILL.md) (Conventional Commits rules below still apply).
 - Do not force-push to `main`.
 - Keep commit messages short and focused on **why**, not a file list.
 

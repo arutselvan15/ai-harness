@@ -4,7 +4,7 @@ This document lists **only harness steps already implemented in this repo**, in 
 
 **What is an AI harness?** A thin layer of repo conventions—runnable app, human docs, agent docs, skills, and verification—so AI-assisted work stays aligned instead of ad-hoc prompting.
 
-**Current status:** Steps 1–7 complete.
+**Current status:** Steps 1–8 complete.
 
 ---
 
@@ -112,9 +112,31 @@ npx --yes @fission-ai/openspec@latest init --tools cursor --no-animation --force
 | `src/ai_harness/`, `uv.lock`, [pyproject.toml](../pyproject.toml) | [uv documentation](https://docs.astral.sh/uv/) |
 | Run: `uv sync --all-groups`, `uv run ai-harness` | [src layout vs flat](https://packaging.python.org/en/latest/discussions/src-layout-vs-flat-layout/) |
 | Test/lint: `uv run pytest`, `uv run ruff check` | [pytest docs](https://docs.pytest.org/en/stable/) |
-| Change that introduced layout: `openspec/changes/add-python-package-layout/` | [Hatchling](https://hatch.pypa.io/latest/) |
+| Change that introduced layout: `openspec/changes/archive/2026-08-16-add-python-package-layout/` | [Hatchling](https://hatch.pypa.io/latest/) |
 
 **Done when:** No root `main.py`; package installs via uv; tests pass; README and AGENTS.md document uv commands.
+
+---
+
+## Step 8 — APM (agent package manager)
+
+**Goal:** Declare agent context dependencies in a portable manifest with a lockfile, aligned with Cursor and local `.agents/skills/`.
+
+| In this repo | Learning links |
+|--------------|----------------|
+| [apm.yml](../apm.yml), [apm.lock.yaml](../apm.lock.yaml) | [APM](https://microsoft.github.io/apm/) |
+| Target: `cursor` · `includes: auto` | [Quickstart](https://microsoft.github.io/apm/quickstart/) |
+| After clone: `apm install` | [Install APM CLI](https://microsoft.github.io/apm/) (`aka.ms/apm-unix`) |
+| Local skills under `.agents/skills/` | [Package anatomy](https://microsoft.github.io/apm/) (manifest schema) |
+
+**Initialize (already done in this repo):**
+
+```bash
+apm init -y --target cursor
+apm lock
+```
+
+**Done when:** `apm.yml` and `apm.lock.yaml` are committed, `apm_modules/` is gitignored, and README/AGENTS.md document `apm install`.
 
 ---
 
@@ -128,6 +150,7 @@ flowchart LR
   D --> E[Step 5 Marketplace + Vulture]
   E --> F[Step 6 OpenSpec]
   F --> G[Step 7 Package + uv]
+  G --> H[Step 8 APM]
 ```
 
 ---

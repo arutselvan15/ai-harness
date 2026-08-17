@@ -1,6 +1,7 @@
 .venv/
 venv/
 .uv/
+apm_modules/
 __pycache__/
 *.py[cod]
 *.egg-info/

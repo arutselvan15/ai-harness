@@ -47,3 +47,18 @@ This repo uses [OpenSpec](https://openspec.dev/) for lightweight specs and chang
 - **Layout:** `openspec/specs/` (capabilities), `openspec/changes/` (in-flight work)
 
 See [OpenSpec getting started](https://github.com/Fission-AI/OpenSpec/blob/main/docs/getting-started.md).
+
+## APM (agent dependencies)
+
+This repo uses [APM](https://microsoft.github.io/apm/) — a manifest for agent skills, prompts, and MCP servers (like npm for agent context).
+
+- **Manifest:** [apm.yml](apm.yml) · **Lockfile:** [apm.lock.yaml](apm.lock.yaml)
+- **Install CLI:** [APM quickstart](https://microsoft.github.io/apm/quickstart/) (`curl -sSL https://aka.ms/apm-unix | sh`)
+- **After clone:** `apm install` (deploys pinned packages to supported harnesses; this repo targets **Cursor**)
+- **Local skills:** `.agents/skills/` (project-authored; listed in `apm.yml` comments)
+
+Example — add a remote package:
+
+```bash
+apm install microsoft/apm-sample-package
+```
