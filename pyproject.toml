@@ -1,0 +1,8 @@
+[project]
+name = "ai-harness"
+version = "0.0.0"
+description = "AI Harness learning project"
+requires-python = ">=3.11"
+
+[project.scripts]
+ai-harness = "main:main"
